@@ -1,0 +1,36 @@
+{
+  "name": "nodebb-plugin-mpn-support",
+  "version": "0.1.0-dev.1",
+  "description": "Private Mini Panel support tickets for NodeBB, based on Ticketding.",
+  "main": "library.js",
+  "author": "BrutalBirdie",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marixdev/nodebb-plugin-mpn-support"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test test/*.test.js",
+    "dev": "scripts/dev.sh",
+    "dev:reset": "scripts/dev.sh --reset"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  },
+  "keywords": [
+    "nodebb",
+    "plugin",
+    "ticketing",
+    "support",
+    "helpdesk",
+    "question-and-answer",
+    "internal-notes"
+  ],
+  "license": "AGPL-3.0-only",
+  "bugs": {
+    "url": "https://github.com/marixdev/nodebb-plugin-mpn-support/issues"
+  },
+  "nbbpm": {
+    "compatibility": "^4.14.3"
+  }
+}

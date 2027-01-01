@@ -1,0 +1,14 @@
+{
+	"name": "nodebb-plugin-mpn-support",
+	"dockerComposeFile": "compose.yml",
+	"service": "app",
+	"workspaceFolder": "/workspaces/nodebb-plugin-mpn-support",
+	"remoteUser": "node",
+	"forwardPorts": [4567],
+	"postCreateCommand": "npm ci",
+	"customizations": {
+		"vscode": {
+			"extensions": ["dbaeumer.vscode-eslint"]
+		}
+	}
+}
