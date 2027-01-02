@@ -28,10 +28,12 @@
 		{ "hook": "action:posts.purge", "method": "onPostsPurge" }
 	],
 	"scss": [
-		"scss/ticketding.scss"
+		"scss/ticketding.scss",
+		"scss/support-editor.scss"
 	],
 	"scripts": [
-		"public/lib/main.js"
+		"public/lib/main.js",
+		"public/lib/support-editor.js"
 	],
 	"modules": {
 		"../admin/plugins/ticketding.js": "./public/lib/admin.js",
